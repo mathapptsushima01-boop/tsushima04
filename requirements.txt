@@ -3,5 +3,6 @@ gspread
 oauth2client
 matplotlib
 numpy
+sympy
 pandas
 
